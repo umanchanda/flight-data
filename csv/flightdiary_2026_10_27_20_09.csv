@@ -1,4 +1,3 @@
-
 Date,"Flight number",From,To,"Dep time","Arr time",Duration,Airline,Aircraft,Registration,"Seat number","Seat type","Flight class","Flight reason",Note,Dep_id,Arr_id,Airline_id,Aircraft_id
 2025-06-20,WN3835,"Philadelphia / Philadelphia (PHL/KPHL)","Chicago / Chicago Midway (MDW/KMDW)",20:15:00,21:25:00,02:10:00,"Southwest Airlines (WN/SWA)","Boeing 737-800 (B738)",N8559Q,,0,1,1,Nonrev,2311,1785,736,231
 2025-06-20,,"Chicago / Chicago Midway (MDW/KMDW)","Philadelphia / Philadelphia (PHL/KPHL)",09:50:00,12:50:00,02:00:00,"Southwest Airlines (WN/SWA)"," ()",,,2,1,1,Revenue,1785,2311,736,0
@@ -282,3 +281,5 @@ Date,"Flight number",From,To,"Dep time","Arr time",Duration,Airline,Aircraft,Reg
 2014-12-18,MU561,"Shanghai / Pudong (PVG/ZSPD)","Sydney / Kingsford Smith (SYD/YSSY)",20:40:00,10:00:00,10:20:00,"China Eastern Airlines (MU/CES)","Airbus A350-900 (A359)",,,0,1,1,Revenue,3653,2834,178,2110
 2014-12-30,MU562,"Sydney / Kingsford Smith (SYD/YSSY)","Shanghai / Pudong (PVG/ZSPD)",12:00:00,19:35:00,10:35:00,"China Eastern Airlines (MU/CES)","Airbus A350-900 (A359)",,,0,1,1,Revenue,2834,3653,178,2110
 2014-12-31,MU587,"Shanghai / Pudong (PVG/ZSPD)","New York / John F Kennedy (JFK/KJFK)",11:30:00,14:25:00,14:55:00,"China Eastern Airlines (MU/CES)","Boeing 777-300ER (B77W)",,,0,1,1,Revenue,3653,1328,178,2023
+2026-10-20,AA2549,"Chicago / O'Hare (ORD/KORD)","Newark / Liberty International (EWR/KEWR)",20:07:00,23:29:00,02:22:00,"American Airlines (AA/AAL)","Boeing 737-800 (B738)",N969NN,17A,1,1,1,Nonrev,2205,851,4,231
+2026-10-27,AA1600,"Newark / Liberty International (EWR/KEWR)","Chicago / O'Hare (ORD/KORD)",06:55:00,08:44:00,02:49:00,"American Airlines (AA/AAL)","Boeing 737-800 (B738)",N843NN,9A,1,1,1,Nonrev,851,2205,4,231
