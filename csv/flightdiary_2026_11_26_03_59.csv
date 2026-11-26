@@ -283,3 +283,6 @@ Date,"Flight number",From,To,"Dep time","Arr time",Duration,Airline,Aircraft,Reg
 2014-12-31,MU587,"Shanghai / Pudong (PVG/ZSPD)","New York / John F Kennedy (JFK/KJFK)",11:30:00,14:25:00,14:55:00,"China Eastern Airlines (MU/CES)","Boeing 777-300ER (B77W)",,,0,1,1,Revenue,3653,1328,178,2023
 2026-10-20,AA2549,"Chicago / O'Hare (ORD/KORD)","Newark / Liberty International (EWR/KEWR)",20:07:00,23:29:00,02:22:00,"American Airlines (AA/AAL)","Boeing 737-800 (B738)",N969NN,17A,1,1,1,Nonrev,2205,851,4,231
 2026-10-27,AA1600,"Newark / Liberty International (EWR/KEWR)","Chicago / O'Hare (ORD/KORD)",06:55:00,08:44:00,02:49:00,"American Airlines (AA/AAL)","Boeing 737-800 (B738)",N843NN,9A,1,1,1,Nonrev,851,2205,4,231
+2026-11-10,UA2368,"Chicago / O'Hare (ORD/KORD)","Newark / Liberty International (EWR/KEWR)",20:40:00,23:59:00,02:19:00,"United Airlines (UA/UAL)","Boeing 737 MAX 8 (B38M)",N17337,14A,1,1,1,Nonrev,2205,851,808,2123
+2026-11-22,WN2758,"Boston / Logan (BOS/KBOS)","Chicago / Chicago Midway (MDW/KMDW)",16:20:00,18:05:00,02:45:00,"Southwest Airlines (WN/SWA)","Boeing 737 MAX 8 (B38M)",N8961K,11C,3,1,1,Revenue,380,1785,736,2123
+2026-11-26,WN218,"Chicago / Chicago Midway (MDW/KMDW)","Cancun / Cancun (CUN/MMUN)",08:45:00,13:25:00,03:40:00,"Southwest Airlines (WN/SWA)","Boeing 737-700 (B737)",N556WN,1D,3,1,1,Revenue,1785,639,736,230
